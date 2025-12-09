@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Section</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+
+
+</head>
+<body>
+
+    <div class="hero-wrapper">
+    
+    
+    <div class="hero-container" id="home">
+  <img
+    src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6"
+    alt="Home interior"
+    class="hero-bg"
+/>
+
+  <header>
+    <div class="logo">HOME SERVICES</div>
+
+    <!-- MENU TOGGLE (MOBILE/TABLET) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-input" />
+    <label for="menu-toggle" class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- NAV + RIGHT ICONS -->
+    <div class="header-right">
+      <nav>
+        <ul>
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#categories">CATEGORIES</a></li>
+          <li><a href="#about">ABOUT US</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <li><a href="#search">SEARCH</a></li>
+        </ul>
+      </nav>
+
+      <div class="right-icons">
+        <!-- <span>🛒</span> -->
+        <span>👤</span>
+        <span>ENG</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO TEXT BOX -->
+  <div class="hero-content-box">
+    <h1>Care You Can Trust, Support for Every Home!!</h1>
+    <p>
+      From appliance repairs to home maintenance, HOME SERVICES delivers reliable,
+      quality service that keeps your home running smoothly.
+    </p>
+  </div>
+
+  <!-- EXPLORE BUTTON -->
+  <div class="explore-btn">Explore →</div>
+</div>
+
+</div>
+
+
+
+
+
+
+  <!-- ========== Popular Categories (quick buttons/cards) ========== -->
+<!-- Popular Categories wrapper so you can control background color -->
+<!-- Popular Categories wrapper (you can change its background color) -->
+<div class="popular-wrapper">
+  <section class="popular-categories" aria-label="Popular categories">
+    <h2 class="popular-categories__title">Popular Categories</h2>
+
+    <div class="popular-categories__pill">
+      <div class="popular-categories__list">
+        <button class="cat-btn">Appliances</button>
+        <button class="cat-btn">Electrical</button>
+        <button class="cat-btn">Plumbing</button>
+        <button class="cat-btn">Cleaning</button>
+        <button class="cat-btn">Pest Control</button>
+        <button class="cat-btn">Carpentry</button>
+        <button class="cat-btn">Security</button>
+        <button class="cat-btn">Painting</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+
+
+
+  <!-- ========== Top Services Grid (6 cards) ========== -->
+<!-- OUTER WRAPPER FOR TOP SERVICES -->
+<div class="top-services-wrapper">
+
+  <section class="top-services" aria-label="Top Services">
+    <div class="top-services__inner">
+
+      <div class="top-services__layout">
+
+        <!-- LEFT SIDE: TITLE + SUBTITLE + CTA -->
+        <div class="top-services__copy">
+
+          <h2 class="top-services__title">Top Services</h2>
+
+          <p class=" top-services__subtitle--hero">
+            Here are the most-requested services our customers rely on. Quick, reliable, and handled by expert technicians-explore our top picks below.
+          </p>
+
+          <div class="top-services__actions">
+            <a href="#contact" class="top-services__btn">Book Service</a>
+          </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: CARDS -->
+        <div class="top-services__masonry">
+
+          <!-- AC -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://www.shutterstock.com/image-photo/hvac-technician-performing-air-conditioner-600nw-2488702851.jpg"
+                 alt="AC service">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Most booked</span>
+              <h3 class="ts-card__title">AC Repair &amp; Service</h3>
+              <p class="ts-card__text">Gas refill, cooling issues, PCB checks and full seasonal service.</p>
+              <div class="ts-card__chips">
+                <span>Same-day visit</span>
+                <span>6-month warranty</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Washing Machine -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://www.shutterstock.com/image-photo/close-two-repairmen-worker-s-260nw-2603786543.jpg"
+                 alt="Washing machine service">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Laundry</span>
+              <h3 class="ts-card__title">Washing Machine</h3>
+              <p class="ts-card__text">Drum noise, motor issues, installation &amp; error code fixes.</p>
+              <div class="ts-card__chips">
+                <span>Front &amp; top-load</span>
+                <span>90-min average</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Refrigerator -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://acservice299.com/wp-content/uploads/2025/01/How-to-Find-Reliable-Fridge-Repair-Services-in-Adelaide-2.jpeg"
+                 alt="Refrigerator repair">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Kitchen</span>
+              <h3 class="ts-card__title">Refrigerator Repair</h3>
+              <p class="ts-card__text">Not cooling, leakage, compressor faults and gas problems.</p>
+              <div class="ts-card__chips">
+                <span>Single &amp; double-door</span>
+                <span>6-month warranty</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- TV Installation -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://content.jdmagicbox.com/v2/comp/hyderabad/b5/040pxx40.xx40.240219114528.l8b5/catalogue/azeem-tv-installation-services-karwan-hyderabad-tv-installation-services-dmxgx2tw09.jpg"
+                 alt="TV installation">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Setup</span>
+              <h3 class="ts-card__title">TV Installation</h3>
+              <p class="ts-card__text">Wall-mount, cable management, display and audio configuration.</p>
+              <div class="ts-card__chips">
+                <span>Any TV size</span>
+                <span>Clean finish</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plumber -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://media.istockphoto.com/id/1678198029/photo/male-engineer-checking-boiler-system-in-a-basement.jpg?s=612x612&w=0&k=20&c=OmVKbAfup3W8MLolVNeBPGTQB35XxutSLHiPeEeoqIw="
+                 alt="Plumber service">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Water</span>
+              <h3 class="ts-card__title">Plumber Services</h3>
+              <p class="ts-card__text">Tap leaks, blockages, mixer replacement &amp; bathroom fittings.</p>
+              <div class="ts-card__chips">
+                <span>Up-front quote</span>
+                <span>Parts support</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Electrician -->
+          <article class="ts-card">
+            <img class="ts-card__img"
+                 src="https://5.imimg.com/data5/SELLER/Default/2021/1/LR/ZI/CO/60261566/15-500x500.jpg"
+                 alt="Electrician">
+            <div class="ts-card__body">
+              <span class="ts-card__badge">Safety</span>
+              <h3 class="ts-card__title">Electrician</h3>
+              <p class="ts-card__text">MCB, wiring, lights, fans, new points &amp; safety inspection.</p>
+              <div class="ts-card__chips">
+                <span>Licensed experts</span>
+                <span>24x7 support</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.masonry -->
+
+      </div><!-- /.layout -->
+
+    </div><!-- /.inner -->
+  </section>
+
+</div>
+ 
+
+
+
+
+
+<!-- ========== Why Choose Us ========== -->
+<section class="promise-section" id="promise">
+  
+  <div class="promise__container">
+
+    <!-- Left visual block -->
+    <div class="promise__visual">
+      <div class="promise__visual-box">
+        <!-- Put whatever image you want here -->
+        <img
+          src="https://pbs.twimg.com/media/GtAs69OWsAAsNDc.jpg"
+          alt="Technician working in a modern living room"
+          class="promise__img"
+        />
+      </div>
+    </div>
+
+    <!-- Right content blocks -->
+    <div class="promise__content">
+
+      <!-- Block 1 -->
+      <div class="promise__item">
+        <h2 class="promise__title">Our Promise To You</h2>
+        <p class="promise__text">
+          We aim to deliver home services that feel smooth, reliable, and respectful — 
+          not rushed or frustrating. Every visit is handled with clear communication 
+          and careful workmanship.
+        </p>
+      </div>
+
+      <!-- Block 2 -->
+      <div class="promise__item">
+        <h3 class="promise__subtitle">Service That Puts Your Home First</h3>
+        <p class="promise__text">
+          From verified technicians to transparent pricing, we build trust through 
+          every step of the process. We fix only what needs fixing — and we explain 
+          everything in simple terms.
+        </p>
+      </div>
+
+      <!-- Block 3 -->
+      <div class="promise__item">
+        <h3 class="promise__subtitle">Clear. Honest. Reliable.</h3>
+        <p class="promise__text">
+          No hidden charges. No unnecessary upselling. Just dependable service with 
+          aftercare support whenever you need it.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+
+
+
+
+<!-- ========== About Us ========== -->
+<div class="about-section-wrapper">
+
+  <section class="about-us" aria-label="About us">
+    <div class="about-us__inner">
+      
+      <div class="about-us__media">
+        <img
+          src="https://www.smarther.co/wp-content/uploads/2021/07/home-service-app-enterprises-blog.png"
+          alt="Smart home and service icons"
+        />
+      </div>
+
+      <div class="about-us__content">
+        <h2>About Us</h2>
+        <p>
+          We are a local home services company focused on fast, reliable, and affordable solutions.
+          From AC and appliance repair to electrical and plumbing work, we’ve completed thousands
+          of jobs backed by service warranties and dedicated support.
+        </p>
+        <p class="about-us__mission">
+          <strong>Mission:</strong> Make trusted home services simple and accessible for everyone.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+
+
+<section class="services-section">
+  <div class="services-box">
+
+    <h2>Our Services</h2>
+
+    <div class="services-columns">
+
+      <div class="services-col">
+        <div class="service-item">AC Repair & Service</div>
+        <div class="service-item">Washing Machine Service</div>
+        <div class="service-item">Refrigerator Repair</div>
+        <div class="service-item">Microwave Repair</div>
+        <div class="service-item">Geyser / Water Heater Service</div>
+        <div class="service-item">RO / Water Purifier Service</div>
+        <div class="service-item">Chimney & Hob Cleaning</div>
+        <div class="service-item">TV Installation & Repair</div>
+      </div>
+
+      <div class="services-col">
+        <div class="service-item">Inverter & Battery Service</div>
+        <div class="service-item">Electrician (Wiring & MCB)</div>
+        <div class="service-item">Plumber Services</div>
+        <div class="service-item">Carpenter Work</div>
+        <div class="service-item">Home Deep Cleaning</div>
+        <div class="service-item">Pest Control</div>
+        <div class="service-item">CCTV Installation & Maintenance</div>
+        <div class="service-item">Painting (Interior & Exterior)</div>
+      </div>
+
+      <div class="services-col">
+        <div class="service-item">Appliance Installation</div>
+        <div class="service-item">Door & Window Repair</div>
+        <div class="service-item">Water Tank Cleaning</div>
+        <div class="service-item">Sofa & Upholstery Cleaning</div>
+        <div class="service-item">Tile & Grout Cleaning</div>
+        <div class="service-item">Modular Kitchen Repairs</div>
+        <div class="service-item">Solar Panel Service</div>
+        <div class="service-item">Dishwasher Repair & Service</div>
+      </div>
+
+      <div class="services-col">
+        <div class="service-item">Chiller & Commercial AC Support</div>
+        <div class="service-item">Generator / Genset Service</div>
+        <div class="service-item">Smart Home Installation</div>
+        <div class="service-item">Home Networking & Wi-Fi Setup</div>
+        <div class="service-item">Glass & Mirror Repairs</div>
+        <div class="service-item">Emergency Plumbing</div>
+        <div class="service-item">Furniture Assembly</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<!-- ========== Customer Reviews (static cards) ========== -->
+<section class="reviews" aria-label="Customer reviews">
+  <div class="reviews__wrap">
+
+    <p class="reviews__eyebrow">Testimonials</p>
+    <h2 class="reviews__title">What Our Customers Say</h2>
+    <p class="reviews__subtitle">Hear from people who trust us with their home services.</p>
+
+    <div class="reviews__grid">
+
+      <article class="review-card">
+        <div class="review-card__stars">
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+        </div>
+        <p class="review-card__quote">
+          “Quick, professional and affordable. The AC service fixed an issue no one else could find.”
+        </p>
+        <div class="review-card__meta">
+          <img class="review-card__avatar" src="https://i.pravatar.cc/45?img=47">
+          <div>
+            <div class="review-card__name">Priya K.</div>
+            <div class="review-card__role">Bengaluru</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="review-card__stars">
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+        </div>
+        <p class="review-card__quote">
+          “Booking was easy and the technician arrived on time. Highly recommended.”
+        </p>
+        <div class="review-card__meta">
+          <img class="review-card__avatar" src="https://i.pravatar.cc/45?img=33">
+          <div>
+            <div class="review-card__name">Aman S.</div>
+            <div class="review-card__role">Mumbai</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="review-card__stars">
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+        </div>
+        <p class="review-card__quote">
+          “Great aftercare — they followed up after the repair to ensure everything was fine.”
+        </p>
+        <div class="review-card__meta">
+          <img class="review-card__avatar" src="https://i.pravatar.cc/45?img=12">
+          <div>
+            <div class="review-card__name">John</div>
+            <div class="review-card__role">Delhi</div>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="review-card">
+        <div class="review-card__stars">
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+        </div>
+        <p class="review-card__quote">
+          “Great aftercare — they followed up after the repair to ensure everything was fine.”
+        </p>
+        <div class="review-card__meta">
+          <img class="review-card__avatar" src="https://i.pravatar.cc/45?img=12">
+          <div>
+            <div class="review-card__name">John</div>
+            <div class="review-card__role">Delhi</div>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="review-card">
+        <div class="review-card__stars">
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+          <svg class="icon-star"><use href="#star"></use></svg>
+        </div>
+        <p class="review-card__quote">
+          “Great aftercare — they followed up after the repair to ensure everything was fine.”
+        </p>
+        <div class="review-card__meta">
+          <img class="review-card__avatar" src="https://i.pravatar.cc/45?img=12">
+          <div>
+            <div class="review-card__name">John </div>
+            <div class="review-card__role">Delhi</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ⭐ SVG STAR ICON DEFINITION (NEEDED!) -->
+  <svg style="display:none;">
+    <symbol id="star" viewBox="0 0 20 20" fill="currentColor">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.921-.755 1.688-1.538 1.118l-3.388-2.462a1 1 0 00-1.176 0l-3.388 2.462c-.783.57-1.838-.197-1.538-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.044 9.401c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z"/>
+    </symbol>
+  </svg>
+
+</section>
+
+
+
+
+
+<!-- ========== How It Works (Service Process) ========== -->
+<section class="how-it-works" aria-label="How it works">
+  <h2 class="how-it-works__title">How It Works</h2>
+
+  <ol class="how-it-works__steps">
+    <li>
+      <h3>1. Book a Service</h3>
+      <p>Select a service, choose a time and submit a booking.</p>
+    </li>
+    <li>
+      <h3>2. Technician Assigned</h3>
+      <p>We assign a verified technician and confirm ETA.</p>
+    </li>
+    <li>
+      <h3>3. Service Completed</h3>
+      <p>Technician performs repair/installation with quality checks.</p>
+    </li>
+    <li>
+      <h3>4. Follow-up & Warranty</h3>
+      <p>We follow up and honor any applicable service warranty.</p>
+    </li>
+  </ol>
+</section>
+
+
+
+
+
+<section class="coverage" aria-label="Coverage areas">
+  <div class="coverage__inner">
+
+    <h2 class="coverage__title">Coverage Areas</h2>
+    <p class="coverage__note">
+      We operate across the following cities & localities. If your area is not listed,
+      contact us — we may still be able to help.
+    </p>
+
+    <div class="coverage__list">
+      <ul>
+        <li>Bengaluru – Koramangala, Indiranagar, Whitefield, Jayanagar</li>
+        <li>Mumbai – Andheri, Bandra, Powai</li>
+        <li>Delhi NCR – Rohini, Gurgaon, Noida</li>
+        <li>Chennai – Adyar, OMR, Velachery</li>
+        <li>Pune – Kothrud, Baner, Viman Nagar</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<!-- ========== Contact Section ========== -->
+<section class="contact" aria-label="Contact">
+
+  <!-- Centered heading -->
+  <h2 class="contact__title">Get in Touch / Book a Service</h2>
+
+  <!-- White card containing form + customer care -->
+  <div class="contact__wrap">
+
+    <!-- Left: Form -->
+    <form class="contact__form" action="#" method="post" novalidate>
+
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required />
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="Your phone number" required />
+      </div>
+
+      <div class="form-row">
+        <label for="service">Service</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>AC Repair & Service</option>
+          <option>Washing Machine Service</option>
+          <option>Electrician</option>
+          <option>Plumbing</option>
+          <option>Home Deep Cleaning</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message (optional)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Describe the issue or request"></textarea>
+      </div>
+
+      <button type="submit" class="btn--primary">Submit Request</button>
+
+    </form>
+
+    <!-- Right: Customer Care Info -->
+    <aside class="contact__info">
+      <h3>Customer Care</h3>
+
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> support@yourdomain.com</p>
+      <p><strong>Hours:</strong> Mon–Sat 9:00am – 6:00pm</p>
+    </aside>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ========== Footer ========== -->
+<footer class="site-footer" aria-label="Site footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__col">
+      <h4>HOME SERVICES</h4>
+      <p>Trusted home services — installations, repairs and maintenance.</p>
+    </div>
+
+    <div class="site-footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h4>Follow Us</h4>
+      <p>Facebook · Instagram · X</p>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <small>© <span id="year">2025</span> HOME SERVICES. All rights reserved.</small>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
